@@ -1,5 +1,17 @@
 In this Hibernate hello world tutorial, we will show you how to create a Hibernate Application to connect MySQL database.
 
+## The Steps Needed to Integrate and Configure Hibernate
+The following steps are used to create simple hibernate applications:
+1. Identify the POJOs that have a database representation.
+2. Identify which properties of those POJOs need to be persisted.
+3. Annotate each of the POJOs to map your Java object's properties to columns in a database table.
+4. Create the database schema using the schema export tool, use an existing database, or create your own database schema.
+5. Add the Hibernate Java libraries to your application’s classpath.
+6. Create a Hibernate XML configuration file that points to your database and your mapped classes.
+7. In your Java application, create a Hibernate Configuration object that references your XML configuration file.
+8. Also in your Java application, build a Hibernate SessionFactory object from the Configuration object.
+9. Retrieve the Hibernate Session objects from the SessionFactory, and write your data access logic for your application (create, retrieve, update, and delete).
+
 ## Technologies and tools used 
 
 * Hibernate 5.3.7.Final
@@ -15,8 +27,8 @@ Let's start developing step by step Hibernate application using Maven as project
 2. Project Directory Structure
 3. Add jar Dependencies to pom.xml
 4. Creating the JPA Entity Class(Persistent class)
-5. Create a Hibernate utility class
-6. Create a Hibernate configuration file - hibernate.cfg.xml
+5. Create a Hibernate configuration file - hibernate.cfg.xml
+6. Create a Hibernate utility class
 7. Create the Main class and Run an Application
 
 ## 1. Create a Simple Maven Project

@@ -1,6 +1,6 @@
 In this Hibernate hello world tutorial, we will show you how to create a Hibernate Application to connect MySQL database.
 
-## The Steps Needed to Integrate and Configure Hibernate
+## The General Steps Needed to Integrate and Configure Hibernate
 The following steps are used to create simple hibernate applications:
 1. Identify the POJOs that have a database representation.
 2. Identify which properties of those POJOs need to be persisted.

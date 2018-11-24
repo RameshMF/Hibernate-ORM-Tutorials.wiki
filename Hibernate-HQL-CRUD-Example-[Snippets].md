@@ -102,6 +102,7 @@ public void deleteStudent(int id) {
     }
 ```
 ## 4. HQL Insert Query Example
+Insert student record into database.
 ```java
 public void insertStudent() {
         Transaction transaction = null;

@@ -2,6 +2,12 @@ In Hibernate, an entity can be removed from a database by calling the Session.de
 
 The following examples demonstrate the use of Session#delete()  and  Session#remove() methods.
 
+### Session.delete(Object object)
+From Java doc: Remove a persistent instance from the datastore. The argument may be an instance associated with the receiving Session or a transient instance with an identifier associated with existing persistent state. This operation cascades to associated instances if the association is mapped with cascade="delete"
+
+### EntityManager.remove(Object entity)
+Remove the entity instance.
+
 In this article, we will JPA annotations for mapping between Student Java class and database table.
 
 ## Technologies and tools used 

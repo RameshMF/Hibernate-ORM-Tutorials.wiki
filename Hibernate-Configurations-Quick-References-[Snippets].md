@@ -37,41 +37,41 @@ Let's create an XML file named as hibernate.cfg.xml under resources folder and w
 ```
 
 ### Database connection properties
-hibernate.connection.driver_class or javax.persistence.jdbc.driver (e.g. org.postgresql.Driver) - Names the JDBC Driver class name.
+* hibernate.connection.driver_class or javax.persistence.jdbc.driver (e.g. org.postgresql.Driver) - Names the JDBC Driver class name.
 
-hibernate.connection.url or javax.persistence.jdbc.url (e.g. jdbc:postgresql:hibernate_orm_test) - Names the JDBC connection URL.
+* hibernate.connection.url or javax.persistence.jdbc.url (e.g. jdbc:postgresql:hibernate_orm_test) - Names the JDBC connection URL.
 
-hibernate.connection.username or javax.persistence.jdbc.user - Names the JDBC connection user name.
+* hibernate.connection.username or javax.persistence.jdbc.user - Names the JDBC connection user name.
 
-hibernate.connection.password or javax.persistence.jdbc.password - Names the JDBC connection password.
+* hibernate.connection.password or javax.persistence.jdbc.password - Names the JDBC connection password.
 
-hibernate.connection.isolation (e.g. REPEATABLE_READ or Connection.TRANSACTION_REPEATABLE_READ) - Names the JDBC connection transaction isolation level.
+* hibernate.connection.isolation (e.g. REPEATABLE_READ or Connection.TRANSACTION_REPEATABLE_READ) - Names the JDBC connection transaction isolation level.
 
-hibernate.connection.autocommit (e.g. true or false (default value)) - Names the initial autocommit mode for JDBC Connections returned from a connection pool created in certain ConnectionProvider impl.
+* hibernate.connection.autocommit (e.g. true or false (default value)) - Names the initial autocommit mode for JDBC Connections returned from a connection pool created in certain ConnectionProvider impl.
 
-hibernate.connection.provider_disables_autocommit (e.g. true or false (default value)) - Indicates a promise by the user that Connections that Hibernate obtains from the configured ConnectionProvider have auto-commit disabled when they are obtained from that provider, whether that provider is backed by a DataSource or some other Connection pooling mechanism.
+* hibernate.connection.provider_disables_autocommit (e.g. true or false (default value)) - Indicates a promise by the user that Connections that Hibernate obtains from the configured ConnectionProvider have auto-commit disabled when they are obtained from that provider, whether that provider is backed by a DataSource or some other Connection pooling mechanism.
 
 ### Hibernate internal connection pool options
-hibernate.connection.initial_pool_size (e.g. 1 (default value)) - Minimum number of connections for the built-in Hibernate connection pool.
+* hibernate.connection.initial_pool_size (e.g. 1 (default value)) - Minimum number of connections for the built-in Hibernate connection pool.
 
-hibernate.connection.pool_size (e.g. 20 (default value)) - Maximum number of connections for the built-in Hibernate connection pool.
+* hibernate.connection.pool_size (e.g. 20 (default value)) - Maximum number of connections for the built-in Hibernate connection pool.
 
-hibernate.connection.pool_validation_interval (e.g. 30 (default value)) - The number of seconds between two consecutive pool validations. During validation, the pool size can increase or decreases based on the connection acquisition request count.
+* hibernate.connection.pool_validation_interval (e.g. 30 (default value)) - The number of seconds between two consecutive pool validations. During validation, the pool size can increase or decreases based on the connection acquisition request count.
 
 ### c3p0 properties
-hibernate.c3p0.min_size (e.g. 1) - Minimum size of C3P0 connection pool.
+* hibernate.c3p0.min_size (e.g. 1) - Minimum size of C3P0 connection pool.
 
-hibernate.c3p0.max_size (e.g. 5) - Maximum size of C3P0 connection pool.
+* hibernate.c3p0.max_size (e.g. 5) - Maximum size of C3P0 connection pool.
 
-hibernate.c3p0.timeout (e.g. 30) - Maximum idle time for C3P0 connection pool.
+* hibernate.c3p0.timeout (e.g. 30) - Maximum idle time for C3P0 connection pool.
 
-hibernate.c3p0.max_statements (e.g. 5) - Maximum size of C3P0 statement cache. 
+* hibernate.c3p0.max_statements (e.g. 5) - Maximum size of C3P0 statement cache. 
 
-hibernate.c3p0.acquire_increment (e.g. 2) - The number of connections acquired at a time when there’s no connection available in the pool.
+* hibernate.c3p0.acquire_increment (e.g. 2) - The number of connections acquired at a time when there’s no connection available in the pool.
 
-hibernate.c3p0.idle_test_period (e.g. 5) - Idle time before a C3P0 pooled connection is validated. 
+* hibernate.c3p0.idle_test_period (e.g. 5) - Idle time before a C3P0 pooled connection is validated. 
 
-hibernate.c3p0 - A setting prefix used to indicate additional c3p0 properties that need to be passed to the underlying c3p0 connection pool.
+* hibernate.c3p0 - A setting prefix used to indicate additional c3p0 properties that need to be passed to the underlying c3p0 connection pool.
 
 Read more at http://docs.jboss.org/hibernate/orm/5.3/userguide/html_single/Hibernate_User_Guide.html#configurations-database-connection
 

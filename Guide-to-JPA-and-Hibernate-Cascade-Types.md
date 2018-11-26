@@ -157,6 +157,7 @@ Although unintuitively, CascadeType.LOCK does not propagate a lock request from 
 However, CascadeType.LOCK allows us to reattach a parent entity along with its children to the currently running Persistence Context.
 
 ### CascadeType.LOCK example
+```java
 Person person = entityManager.find( Person.class, 1L );
 assertEquals( 1, person.getPhones().size() );
 Phone phone = person.getPhones().get( 0 );

@@ -64,9 +64,11 @@ We use Apache Maven to manage the projects dependencies. Add the following depen
 </project>
 ```
 ## 4. Creating an Embeddable Class using @Embeddable
-```java
+
 Let's create Address and Name classes as Embeddable Class. The advantage of using embedded objects is that they are reusable and you can map two entities to the same database table.
+
 ### Address.java
+
 ```java
 package net.javaguides.hibernate.entity;
 

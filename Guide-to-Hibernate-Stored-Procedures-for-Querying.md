@@ -1,4 +1,8 @@
 Hibernate provides support for queries via stored procedures and functions. Stored procedure arguments are declared using the IN parameter type, and the result can be either marked with an OUT parameter type, a REF_CURSOR or it could just return the result like a function.
+## Table of contents
+1. MySQL stored procedure
+2. MySQL function
+3. Using named queries to call stored procedures
 
 ## 1. MySQL stored procedure
 For example, consider we have MySQL stored procedure with OUT parameter type:

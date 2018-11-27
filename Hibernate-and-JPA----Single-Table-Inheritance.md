@@ -271,8 +271,7 @@ public class HibernateUtil {
     }
 }
 ```
-## 7. Create the main App class and Run an Application
-Here is main App class which is used to connect MySQL database and persist Student object in database table. Let's test Hibernate application to connect MySQL database.
+## 7. Create the main App class and Run an Application.
 ```java
 package net.javaguides.hibernate;
 

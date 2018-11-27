@@ -1,5 +1,13 @@
 Hibernate provides an option to execute queries in the native SQL dialect of your database. This is useful if you want to utilize database-specific features such as window functions, Common Table Expressions (CTE) or the CONNECT BY option in Oracle. It also provides a clean migration path from a direct SQL/JDBC based application to Hibernate/JPA. Hibernate also allows you to specify handwritten SQL (including stored procedures) for all create, update, delete, and retrieve operations.
 
+## Table of contents
+1. Scalar queries
+2. Entity queries
+3. Handling associations and collections
+4. Returning multiple entities
+5. Returning DTOs (Data Transfer Objects)
+6. Handling inheritance
+7. Parameters
 Let's dig more into Hibernate native SQL queries with examples snippets.
 
 Note that from Hibernate 5.2 createSQLQuery() method is deprecated. The Javadoc of the deprecated createSQLQuery(String) describes what to use instead:

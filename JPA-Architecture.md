@@ -117,7 +117,7 @@ public class Student {
     }
 }
 ```
-## Usage of EntityManager,EntityManagerFactory and EntityTransaction
+### Usage of EntityManager,EntityManagerFactory and EntityTransaction
 Note that from above Class Level Architecture, we are using EntityManager,EntityManagerFactory and EntityTransaction interfaces in this snippet. In this example, we use persist() method to store student object into database.
 ```java
 package net.javaguides.hibernate;

@@ -1,7 +1,11 @@
 EntityTransaction Interface used to control transactions on resource-local entity managers. The EntityManager.getTransaction() method returns the EntityTransaction interface.
 
-EntityTransaction is a class which is used to manage the operations for an EntityManager instance. There is one-to-one relationship exists between EntityTransaction and EntityManager.
-EntityTransaction Interface provides important methods to handle Transactions in JPA based applications. The below are important methods of EntityTransaction Interface:
+A transaction is a set of operations that either fail or succeed as a unit. Transactions are a fundamental part of persistence. A database transaction consists of a set of SQL DML (Data Manipulation Language) operations that are committed or rolled back as a single unit. An object-level transaction is one in which a set of changes made to a set of objects are committed to the database as a single unit.
+
+JPA provides two mechanisms for transactions. When used in Java EE JPA provides integration with JTA (Java Transaction API). JPA also provides its own EntityTransaction implementation for Java SE and for use in a non-managed mode in Java EE. Transactions in JPA are always at the object level, this means that all changes made to all persistent objects in the persistence context are part of the transaction.
+
+EntityTransaction Interface provides important methods to handle Transactions in JPA based applications. The below are important methods of EntityTransaction Interface.
+
 ## EntityTransaction Interface - Method Summary 
 
 ### EntityTransaction Interface - Class Diagram
@@ -18,5 +22,18 @@ diagram here
 
 ## EntityTransaction Interface Example
 Let's use few important EntityTransaction interface methods to handle transactions in JPA based applications.
+```java
+private static void insertEntity() {
+    EntityManagerFactory entityManagerFactory = Persistence.createEntityManagerFactory("PERSISTENCE");
+    EntityManager entityManager = entityManagerFactory.createEntityManager();
+    EntityTransaction entityTransaction = entityManager.getTransaction();
+    entityTransaction.begin();
+    Student student = new Student("Ramesh", "Fadatare", "rameshfadatare@javaguides.com");
+    entityManager.persist(student);
+    entityManager.getTransaction().commit();
+    entityManager.close();
+    entityManagerFactory.close();
+}
+```
 
 

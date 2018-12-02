@@ -45,7 +45,7 @@ entityManager.persist(student);
 ```java
 entityManager.getTransaction().commit();
 ```
-Step 6: Releasing the factory resources.
+### Step 6: Releasing the factory resources.
 ```java
 entityManager.close();
 		entityManagerFactory.close();

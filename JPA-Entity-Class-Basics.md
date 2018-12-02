@@ -1,5 +1,16 @@
 An entity is a lightweight persistence domain object. Typically, an entity represents a table in a relational database, and each entity instance corresponds to a row in that table.
-
+## Table of contents
+1. Defining a JPA Entity Class
+2. Requirements for Entity Classes
+3. Persistent Fields and Properties in Entity Classes
+4. Persistent Fields
+5. Persistent Properties
+6. Using Collections in Entity Fields and Properties
+7. Primary Keys in Entities
+8. Relationship Mapping
+9. Cascade Operations and Relationships
+10. Orphan Removal in Relationships
+11. Embeddable Classes in Entities
 ## 1. Defining a JPA Entity Class
 To be able to store Point objects in the database using JPA we need to define an entity class. A JPA entity class is a POJO (Plain Old Java Object) class, i.e. an ordinary Java class that is marked (annotated) as having the ability to represent objects in the database. Conceptually this is similar to serializable classes, which are marked as having the ability to be serialized.
 

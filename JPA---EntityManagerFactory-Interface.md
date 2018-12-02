@@ -7,20 +7,20 @@ This class diagram shows a list of APIs EntityManagerFactory Interface provides.
 
 ## EntityManagerFactory Interface - Method Summary
 
-<T> void addNamedEntityGraph(String graphName, EntityGraph<T> entityGraph) - Add a named copy of the EntityGraph to the EntityManagerFactory.
-void	addNamedQuery(String name, Query query) - Define the query, typed query, or stored procedure query as a named query such that future query objects can be created from it using the createNamedQuery or createNamedStoredProcedureQuery method.
-void	close() - Close the factory, releasing any resources that it holds.
-EntityManager	createEntityManager() - Create a new application-managed EntityManager.
-EntityManager	createEntityManager(Map map) - Create a new application-managed EntityManager with the specified Map of properties.
-EntityManager	createEntityManager(SynchronizationType synchronizationType) - Create a new JTA application-managed EntityManager with the specified synchronization type.
-EntityManager	createEntityManager(SynchronizationType synchronizationType, Map map) - Create a new JTA application-managed EntityManager with the specified synchronization type and map of properties.
-Cache	getCache() - Access the cache that is associated with the entity manager factory (the "second level cache").
-CriteriaBuilder	getCriteriaBuilder() - Return an instance of CriteriaBuilder for the creation of CriteriaQuery objects.
-Metamodel	getMetamodel() - Return an instance of Metamodel interface for access to the metamodel of the persistence unit.
-PersistenceUnitUtil	getPersistenceUnitUtil() - Return interface providing access to utility methods for the persistence unit.
-Map<String,Object>	getProperties() - Get the properties and associated values that are in effect for the entity manager factory.
-boolean	isOpen() - Indicates whether the factory is open.
-<T> T	unwrap(Class<T> cls) - Return an object of the specified type to allow access to the provider-specific API.
+* <T> void addNamedEntityGraph(String graphName, EntityGraph<T> entityGraph) - Add a named copy of the EntityGraph to the EntityManagerFactory.
+* void	addNamedQuery(String name, Query query) - Define the query, typed query, or stored procedure query as a named query such that future query objects can be created from it using the createNamedQuery or createNamedStoredProcedureQuery method.
+* void	close() - Close the factory, releasing any resources that it holds.
+* EntityManager	createEntityManager() - Create a new application-managed EntityManager.
+* EntityManager	createEntityManager(Map map) - Create a new application-managed EntityManager with the specified Map of properties.
+* EntityManager	createEntityManager(SynchronizationType synchronizationType) - Create a new JTA application-managed EntityManager with the specified synchronization type.
+* EntityManager	createEntityManager(SynchronizationType synchronizationType, Map map) - Create a new JTA application-managed EntityManager with the specified synchronization type and map of properties.
+* Cache	getCache() - Access the cache that is associated with the entity manager factory (the "second level cache").
+* CriteriaBuilder	getCriteriaBuilder() - Return an instance of CriteriaBuilder for the creation of CriteriaQuery objects.
+* Metamodel	getMetamodel() - Return an instance of Metamodel interface for access to the metamodel of the persistence unit.
+* PersistenceUnitUtil	getPersistenceUnitUtil() - Return interface providing access to utility methods for the persistence unit.
+* Map<String,Object>	getProperties() - Get the properties and associated values that are in effect for the entity manager factory.
+* boolean	isOpen() - Indicates whether the factory is open.
+* <T> T	unwrap(Class<T> cls) - Return an object of the specified type to allow access to the provider-specific API.
 
 ## EntityManagerFactory Interface Example
 Let's demonstrates the important methods of EntityManagerFactory Interface with an example. In this example, we will use createEntityManager() method to create a new application-managed EntityManager.
